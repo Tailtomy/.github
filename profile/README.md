@@ -2,6 +2,8 @@
 
 We build tools that let you run software on your own computer and use it from another device.
 
+**[Official website](https://tailtomy.com/en/) · [日本語サイト](https://tailtomy.com/)**
+
 ## [Tailtomy Browser](https://github.com/Tailtomy/tailtomy-browser)
 
 Open a browser on your PC and control it from your phone. Lock your phone or switch apps, then reconnect to the same session while your PC stays on. Optional alerts let you know when the screen stops changing.
